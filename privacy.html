@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · PumpkInc Soft</title>
+  <meta name="description" content="How PumpkInc Soft's mobile apps, including Grove War, handle your information.">
+  <meta name="theme-color" content="#15110e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M30 10c0-4 3-7 7-7' fill='none' stroke='%236f9a45' stroke-width='5' stroke-linecap='round'/%3E%3Cellipse cx='18' cy='38' rx='14' ry='19' fill='%23e8681a'/%3E%3Cellipse cx='46' cy='38' rx='14' ry='19' fill='%23e8681a'/%3E%3Cellipse cx='32' cy='38' rx='14' ry='21' fill='%23ff8a2a'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #15110e;
+      --card: #211a15;
+      --card-hi: #2a211a;
+      --line: rgba(255, 196, 140, 0.12);
+      --text: #f7ecdf;
+      --muted: #bcab9a;
+      --pumpkin: #ff8a2a;
+      --gold: #ffc163;
+      --display: ui-rounded, "SF Pro Rounded", "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(60rem 36rem at 85% -10%, rgba(255, 138, 42, 0.13), transparent 60%), var(--bg);
+      color: var(--text);
+      font-family: var(--body);
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--gold); text-underline-offset: 3px; }
+    a:hover { color: var(--pumpkin); }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+    .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+    .doc { width: min(760px, 100% - 40px); margin-inline: auto; }
+
+    header {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      background: rgba(21, 17, 14, 0.72);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+    .brand:hover { color: var(--text); }
+    .brand svg { width: 34px; height: 34px; }
+    .wordmark { font-family: var(--display); font-weight: 800; font-size: 20px; letter-spacing: -0.01em; }
+    .wordmark b { color: var(--pumpkin); font-weight: 800; }
+    .wordmark span { color: var(--muted); font-weight: 600; }
+    .back { color: var(--muted); font-weight: 600; font-size: 15px; text-decoration: none; }
+    .back:hover { color: var(--text); }
+
+    main { padding: 56px 0 72px; }
+    .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--pumpkin); margin: 0 0 8px; }
+    h1 { font-family: var(--display); font-weight: 800; font-size: clamp(36px, 5.5vw, 54px); line-height: 1.05; letter-spacing: -0.025em; margin: 0 0 12px; }
+    .dates { color: var(--muted); font-size: 15px; margin: 0 0 32px; }
+    h2 { font-family: var(--display); font-weight: 800; font-size: 24px; letter-spacing: -0.01em; line-height: 1.25; margin: 44px 0 10px; }
+    h3 { font-family: var(--display); font-size: 18px; margin: 24px 0 6px; }
+    p, li { color: #e6d8c9; }
+    ul { padding-left: 1.2em; }
+    li { margin: 6px 0; }
+    li::marker { color: var(--pumpkin); }
+    strong { color: var(--text); }
+
+    .summary {
+      border-radius: 20px; padding: 24px 26px;
+      background: linear-gradient(180deg, var(--card-hi), var(--card));
+      border: 1px solid rgba(255, 138, 42, 0.28);
+    }
+    .summary h2 { margin-top: 0; font-size: 20px; }
+    .summary ul { margin: 0; }
+
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: 16px; }
+    th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+    th { font-family: var(--display); color: var(--gold); font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; font-weight: 700; }
+    td { color: #e6d8c9; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,0.015); }
+    .table-wrap table { margin: 0; }
+    .table-wrap tr:last-child td { border-bottom: 0; }
+
+    .mail { font-family: var(--display); font-weight: 700; }
+
+    footer { padding: 0 0 48px; color: var(--muted); font-size: 14px; }
+    .foot { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 28px; }
+    .foot .brand svg { width: 26px; height: 26px; }
+    .foot .wordmark { font-size: 16px; }
+    .foot-links { display: flex; gap: 22px; }
+    .foot-links a { color: var(--text); font-weight: 600; text-decoration: none; }
+    .foot-links a:hover { color: var(--pumpkin); text-decoration: underline; }
+    .foot-links a[aria-current="page"] { color: var(--pumpkin); }
+
+    @media (max-width: 640px) {
+      body { font-size: 16px; }
+      main { padding: 36px 0 56px; }
+      .summary { padding: 20px; }
+      th, td { padding: 10px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="pk-body" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffab55"/>
+        <stop offset="0.55" stop-color="#ff8a2a"/>
+        <stop offset="1" stop-color="#d9570f"/>
+      </linearGradient>
+      <linearGradient id="pk-side" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f28a3a"/>
+        <stop offset="1" stop-color="#b9480c"/>
+      </linearGradient>
+      <symbol id="pumpkin" viewBox="0 0 120 120">
+        <path d="M60 30 C 58 20, 60 13, 67 8" fill="none" stroke="#5d8638" stroke-width="7" stroke-linecap="round"/>
+        <path d="M66 14 C 76 6, 90 10, 92 18 C 82 22, 72 20, 66 14 Z" fill="#7fae4f"/>
+        <ellipse cx="33" cy="72" rx="25" ry="34" fill="url(#pk-side)"/>
+        <ellipse cx="87" cy="72" rx="25" ry="34" fill="url(#pk-side)"/>
+        <ellipse cx="46" cy="72" rx="23" ry="37" fill="url(#pk-body)"/>
+        <ellipse cx="74" cy="72" rx="23" ry="37" fill="url(#pk-body)"/>
+        <ellipse cx="60" cy="72" rx="20" ry="39" fill="url(#pk-body)"/>
+        <path d="M60 36 C 52 52, 52 92, 60 110" fill="none" stroke="#c4520f" stroke-opacity=".45" stroke-width="2"/>
+        <path d="M60 36 C 68 52, 68 92, 60 110" fill="none" stroke="#c4520f" stroke-opacity=".45" stroke-width="2"/>
+        <ellipse cx="50" cy="52" rx="6" ry="11" fill="#fff" fill-opacity=".22" transform="rotate(-18 50 52)"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="PumpkInc Soft, home">
+        <svg aria-hidden="true"><use href="#pumpkin"/></svg>
+        <span class="wordmark">Pumpk<b>Inc</b> <span>Soft</span></span>
+      </a>
+      <a class="back" href="index.html">← Back to home</a>
+    </div>
+  </header>
+
+  <main>
+    <article class="doc">
+      <p class="eyebrow">Legal</p>
+      <h1>Privacy policy</h1>
+      <!-- EDIT: update this date whenever you change the policy. -->
+      <p class="dates">Effective 6 December 2026</p>
+
+      <section class="summary" aria-labelledby="short">
+        <h2 id="short">The short version</h2>
+        <ul>
+          <li><strong>We don't collect your personal information.</strong> Our apps have no accounts or sign-in, and we run no servers that receive your data.</li>
+          <li><strong>Your game progress stays on your phone.</strong> It's saved only on your device.</li>
+          <li><strong>Ads are shown by Google AdMob.</strong> Google collects some device information to show ads, measure them and prevent fraud, as described below.</li>
+        </ul>
+      </section>
+
+      <h2>Who we are</h2>
+      <p>PumpkInc Soft ("we", "us") makes games and apps for mobile platforms. This policy explains how our apps handle information. It applies to our mobile apps published on Google Play, currently:</p>
+      <ul>
+        <li><strong>Grove War</strong> (Android)</li>
+      </ul>
+
+      <h2>Information we collect</h2>
+      <p>We, PumpkInc Soft, do not collect, receive or store any personal information from our apps. Our apps don't ask for your name, email address, contacts, photos or location, and they don't have accounts or sign-in.</p>
+
+      <h2>Information saved on your device</h2>
+      <p>To remember your progress, Grove War saves a small amount of information in the app's private storage on your phone. It is never sent to us.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>What</th><th>Why</th></tr></thead>
+          <tbody>
+            <tr><td>Your in-game coin balance</td><td>So your coins are still there next time you play. Coins are part of the game only: they can't be bought, sold or exchanged for money.</td></tr>
+            <tr><td>The side you last picked (Sunflowers or Cacti)</td><td>So it's already selected the next time you open the game.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Uninstalling the app, or clearing its data in your phone's settings, deletes this information.</p>
+
+      <h2>Advertising</h2>
+      <p>Grove War shows ads provided by <strong>Google AdMob</strong>, a service of Google LLC: a full-screen ad when you lose a game, and an optional video ad you can choose to watch to refill your coins. To show and measure these ads and to prevent ad fraud, the Google Mobile Ads SDK in the app automatically collects and shares with Google information such as:</p>
+      <ul>
+        <li><strong>Device and advertising identifiers</strong>, such as your Android advertising ID and app set ID;</li>
+        <li><strong>IP address</strong>, which may be used to estimate the general location of your device;</li>
+        <li><strong>Interactions with ads and the app</strong>, such as app launches, taps and ad views;</li>
+        <li><strong>Diagnostic information</strong>, such as crash logs and performance data.</li>
+      </ul>
+      <p>This information is encrypted in transit and is handled by Google under its own policies. We don't receive it in a form that identifies you. To learn more, see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+
+      <h3>Your choices about ads</h3>
+      <ul>
+        <!-- NOTE: the next line is true once the consent prompt (Google UMP) is added to the app. -->
+        <li>If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent before ads can be personalised, and you can change your choice later.</li>
+        <li>On Android you can reset or delete your advertising ID, or opt out of personalised ads, in your phone's settings (usually <strong>Settings › Google › Ads</strong>, or <strong>Settings › Privacy › Ads</strong>).</li>
+        <li>You can manage how Google personalises ads at <a href="https://myadcenter.google.com" rel="noopener">My Ad Center</a>.</li>
+      </ul>
+
+      <h2>Permissions</h2>
+      <p>Grove War uses the <strong>Internet</strong> permission to load ads, and the <strong>advertising ID</strong> permission used by Google AdMob. It doesn't request access to your camera, microphone, contacts, photos, files or location.</p>
+
+      <h2>Children</h2>
+      <p>Our apps are not directed at children under 13, and we don't knowingly collect personal information from children. If you believe a child has provided personal information through one of our apps, please contact us and we will help.</p>
+
+      <h2>Security</h2>
+      <p>Because we don't collect personal information, we don't hold any of yours. Information sent by the Google Mobile Ads SDK is encrypted in transit.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>We may update this policy when our apps change. We'll post the new version on this page and update the effective date at the top.</p>
+
+      <h2>Contact us</h2>
+      <!-- EDIT: replace the placeholder address below (both the href and the text) with your real contact email. -->
+      <p>Questions about this policy or our apps? Email us at <a class="mail" href="mailto:hello@pumpkincsoft.com">hello@pumpkincsoft.com</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <a class="brand" href="index.html" aria-label="PumpkInc Soft, home">
+        <svg aria-hidden="true"><use href="#pumpkin"/></svg>
+        <span class="wordmark">Pumpk<b>Inc</b> <span>Soft</span></span>
+      </a>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="privacy.html" aria-current="page">Privacy policy</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <span>© 2026 PumpkInc Soft. All rights reserved.</span>
+    </div>
+  </footer>
+</body>
+</html>
